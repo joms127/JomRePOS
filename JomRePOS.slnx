@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JomRePOS.Data/JomRePOS.Data.csproj" Id="55c4beb9-d64d-412a-af73-85ba0a4ee01c" />
+  <Project Path="JomRePOS.Domain/JomRePOS.Domain.csproj" Id="baa170db-da9b-4e53-a2a4-954770720a2f" />
+  <Project Path="JomRePOS.Services/JomRePOS.Services.csproj" Id="e290f6a8-5e64-4959-9644-c0079ff69292" />
+  <Project Path="JomRePOS.WinForms/JomRePOS.WinForms.csproj" Id="ef5fa101-64a0-4f0e-b4c7-bbd5b28d92ae" />
+</Solution>
